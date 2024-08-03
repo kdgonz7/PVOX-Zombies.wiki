@@ -123,7 +123,7 @@ Doing that is easy, we can simply use the `RegisterPlayerModel` function that PV
 
 ```lua
 -- registers the PM to our vox pack
--- now, when we restart and load into the game,
+-- now, when we restart and load into the game with the playermodel,
 -- our vox back will show up and play.
 
 PVox:RegisterPlayerModel("models/player/kleiner.mdl", "jims-cool-voxes")
